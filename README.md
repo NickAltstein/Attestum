@@ -3,7 +3,7 @@
 **Pre-launch: no customers or assessments delivered yet.**
 
 The intelligence layer for continuously improving industrial automation.
-Attestum is a company that sells verified evidence: the Evidence Passport, an independently checkable record that an industrial robot cell improved — by how much, at what cost, and with what uncertainty.
+Attestum is a company that sells evidence: the Evidence Passport, an independently checkable record that an industrial robot cell improved — by how much, at what cost, and with what uncertainty.
 
 ## What we do
 
@@ -11,7 +11,7 @@ We run retrospective assessments of robotic work cells using only data our custo
 
 ## What we sell
 
-The Evidence Passport is the product. It has eleven sections — cell and robot identification, data provenance, frozen evaluation conditions, statistical uncertainty, safety oversight, reproducible artifacts and hashes — and every number in it traces back to a hash the customer can verify. The outcome is a ternary, not a binary: verified improvement, clear negative, or no-go. A clear negative is a publishable and chargeable result; telling a customer what not to spend software money on is worth paying for.
+The Evidence Passport is the product. It has eleven sections — cell and robot identification, data provenance, fixed evaluation conditions, statistical uncertainty, safety oversight, reproducible artifacts and hashes — and every number in it traces back to a hash the customer can verify. The outcome is a ternary, not a binary: verified improvement, clear negative, or no-go. A clear negative is a publishable and chargeable result; telling a customer what not to spend software money on is worth paying for.
 
 ## How we price
 

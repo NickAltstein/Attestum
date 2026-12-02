@@ -31,7 +31,7 @@ class Brand:
         "The intelligence layer for continuously improving industrial automation."
     )
     domain: str = "attestum.com"
-    repo_url: str = "https://github.com/NickAiNYC/Attestum"
+    repo_url: str = "https://github.com/NickAltstein/Attestum"
     package_version: str = "0.1.0"
     contact_email: str = "contact@attestum.com"
 
